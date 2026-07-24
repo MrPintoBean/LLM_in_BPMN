@@ -1,1 +1,2 @@
 # LLM_in_BPMN
+This repository contains two supplementary criteria tables for the seminar paper “A Structured Literature Review of Current Evaluation Metrics for LLM-Assisted BPMN Process Modeling.” The first table systematizes the evaluation criteria and metrics identified in the literature. The second documents the meta-evaluation of the reviewed approaches. Together, they provide the basis for comparing the studies.
